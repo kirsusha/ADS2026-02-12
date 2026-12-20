@@ -6,7 +6,7 @@ public class GraphA {
         Scanner scanner = new Scanner(System.in);
         String line = scanner.nextLine();
 
-        // Parse edges (строковые метки вершин)
+
         Map<String, Set<String>> adj = new TreeMap<>();
         Set<String> allNodes = new TreeSet<>();
 
